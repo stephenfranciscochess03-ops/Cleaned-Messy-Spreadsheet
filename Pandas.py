@@ -20,8 +20,6 @@ Total_Calculation = lambda: df['Unit Price'] * df['Qty']
 df = df.fillna({"Total": Total_Calculation()})
 Qty_Calculation  = lambda:df["Total"] / df["Unit Price"]
 df = df.fillna({"Qty": Qty_Calculation()})
-def Quantity_calc(Total, Unit_Price):
-      return Total / Unit_Price
 
 # 3. Fixes Head set
 df["Product"] = df["Product"].replace({"Head set": "Headset", "Head Set": "Headset"})
@@ -33,7 +31,6 @@ df3 = pd.to_datetime(df["Date"], format="%m/%d/%Y", errors="coerce")
 df4 = pd.to_datetime(df["Date"], format="%b %d, %Y", errors="coerce")
 
 df["Date"] = df1.combine_first(df2).combine_first(df3).combine_first(df4)
-
 # 5. Removes Duplicates
 df = df.drop_duplicates()
 
@@ -48,11 +45,24 @@ df_product_sales = total_product_sales["Total"].sum().reset_index()
 df_monthly_sales = total_month_sales["Total"].sum().reset_index()
 
 df["Date"] = df["Date"].dt.date
-df_monthly_sales["Date"] = df_monthly_sales["Date"].dt.date
+df_monthly_sales["Date"] = df_monthly_sales["Date"].dt.strftime("%Y-%m")
 
 # 9. Handles Missing Names
 df = df.fillna({"Sales Rep": "None"})
 
+# 10. Sorts out the rows by Data
+df = df.sort_values(by=["Date"])
+
+# 11. Mismatch Check
+Mismatched_row = df["Qty"] * df["Unit Price"] != df["Total"]
+df.loc[df["Total"] == 0] = df["Qty"] * df["Unit Price"]
+bad_rows = df[Mismatched_row]
+if len(bad_rows) == 0:
+      print("Check Passed: every Total is equal to Qty x Unit Price")
+else:
+      print("Error Mismatched Total")
+
+# 12. Exports to Excel File along with the 2 summaries
 with pd.ExcelWriter("messy_sales.xlsx") as writer:
       df.to_excel(writer, sheet_name="Clean Sales", index=False)
       df_product_sales.to_excel(writer, sheet_name="Sales Per Product", index=False)
