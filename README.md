@@ -4,9 +4,10 @@ Learned Pandas and how to clean and organize a spreadsheet
 I used pandas for the first time.
 The code has comments that points out the exact steps on how i cleaned it.
 I also went ahead and got the total sales for each product and month in separate sheets.
-I changed every date format to year-month-day and then year-month for total_month_sales because they were all random and scrambled in different formats
+I changed every date format to year-month-day and then year-month for total_month_sales because they were all random and scrambled in different formats.
+Dates with dashes and the year last were read as day-month-year, because that's how this file is formatted.
 Order 1011 had Qty -3 but a Total of 5400, so in turn i recalculated Qty by dividing total by Unit Price which returned 6. This shall fix all values in qty that are in the negatives.
-Deleted Duplicate rows
+and deleted duplicate rows.
 
 From one heck of a messy fake sales example spreadsheet
 <img width="336" height="723" alt="image" src="https://github.com/user-attachments/assets/d50f963c-506b-4dba-8266-726f9a0ed143" />
