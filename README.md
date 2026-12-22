@@ -17,8 +17,8 @@ Into a nice looking, fantastic, organized and eye candy one.
 
 
 I recalculated the missing and negative Total/Qty Values, fixed their data types, And decided that with missing names it is just better to label them as "Unknown".
-sorted out the order of rows by date from oldest to newest
-And one last thing. The script checks for any mismatched rows of Total and confirms if Total = Qty x Unit Price
+sorted out the order of rows by date and Order ID from oldest to newest and so orders on the same day always come out in the same order.
+And one last thing. The script checks for any mismatched rows of Total and confirms if Total = Qty x Unit Price then stops from exporting if there are any mismatches
 If you would like to test this out yourself you oughtta run in your terminal
 ```
 pip install pandas openpyxl 
