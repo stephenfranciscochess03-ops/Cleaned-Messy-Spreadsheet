@@ -50,12 +50,11 @@ df_monthly_sales["Date"] = df_monthly_sales["Date"].dt.strftime("%Y-%m")
 # 9. Handles Missing Names
 df = df.fillna({"Sales Rep": "Unknown"})
 
-# 10. Sorts out the rows by Data
-df = df.sort_values(by=["Date"])
+# 10. Sorts out the rows by Date
+df = df.sort_values(by=["Date", "Order ID"])
 
 # 11. Mismatch Check
-Mismatched_row = df["Qty"] * df["Unit Price"] != df["Total"]
-bad_rows = df[Mismatched_row]
+bad_rows = df[(df["Qty"] * df["Unit Price"] - df["Total"]).abs() > 0.01]
 if len(bad_rows) == 0:
       print("Check Passed: every Total is equal to Qty x Unit Price")
 else:
