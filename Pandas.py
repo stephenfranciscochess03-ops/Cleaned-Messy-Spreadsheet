@@ -48,19 +48,18 @@ df["Date"] = df["Date"].dt.date
 df_monthly_sales["Date"] = df_monthly_sales["Date"].dt.strftime("%Y-%m")
 
 # 9. Handles Missing Names
-df = df.fillna({"Sales Rep": "None"})
+df = df.fillna({"Sales Rep": "Unknown"})
 
 # 10. Sorts out the rows by Data
 df = df.sort_values(by=["Date"])
 
 # 11. Mismatch Check
 Mismatched_row = df["Qty"] * df["Unit Price"] != df["Total"]
-df.loc[df["Total"] == 0] = df["Qty"] * df["Unit Price"]
 bad_rows = df[Mismatched_row]
 if len(bad_rows) == 0:
       print("Check Passed: every Total is equal to Qty x Unit Price")
 else:
-      print("Error Mismatched Total")
+      raise ValueError("Error Mismatched Total")
 
 # 12. Exports to Excel File along with the 2 summaries
 with pd.ExcelWriter("messy_sales.xlsx") as writer:
