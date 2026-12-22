@@ -1,0 +1,59 @@
+Order ID,Date,Product,Region,Sales Rep,Qty,Unit Price,Total
+1048,2026-10-10,Keyboard,North,Ana Cruz,9,900,8100
+1034,2026-03-01,USB cable , NORTH,Ben Reyes,9,120,1080
+1044,25-02-2026,Headset,south,Ben Reyes,5,1800,9000
+1031,"Jul 26, 2026",Headset,south,Carla Tan,2,1800,"P3,600"
+1007,"Jul 25, 2026",Head set,east,Carla Tan,9,"1,800",16200
+1021,05-10-2026,LAPTOP ,North,Ana Cruz,1,45000,N/A
+1003,2026-09-14,Mouse, NORTH,Ana Cruz,,350,700
+1016,6/22/2026,Headset,West,Ben Reyes,7,1800,"P12,600"
+1051,2026-07-03,Head set,East,Carla Tan,3,1800,5400
+1012,"Jan 24, 2026",headset,East ,Dan Lim,2,1800,3600
+1030,"Aug 20, 2026",KEYBOARD,north ,Ana Cruz,4,900,3600
+1029,2026-06-03,Monitor,south,Ben Reyes,6,"8,500",51000
+1018,14-03-2026,Keyboard,East ,Ana Cruz,1,900,900
+1037,9/14/2026,Monitor,south,Ben Reyes,10,8500,85000
+1038,"Mar 6, 2026",USB cable ,SOUTH ,Ana Cruz,1,120,120
+1024,12/9/2026,LAPTOP ,West,Ben Reyes,6,45000,270000
+1039,2026-06-22,USB cable ,West,Ben Reyes,1,120,120
+1019,"Jul 13, 2026",Monitor,west ,Dan Lim,9,8500,76500
+1054,5/2/2026,laptop,SOUTH ,Carla Tan,3,45000,135000
+1047,"Jan 11, 2026",LAPTOP ,West,Dan Lim,,45000,270000
+1002,2026-09-07,usb cable,north ,Ana Cruz,,120,120
+1025,23-03-2026,USB cable ,North,Carla Tan,6,120,720
+1008,2026-03-23,KEYBOARD,south,Dan Lim,4,900,3600
+1050,17-09-2026,Monitor,west ,Ana Cruz,3,8500,25500
+1010,2026-08-14,KEYBOARD, NORTH,Carla Tan,3,900,2700
+1031,"Jul 26, 2026",Headset,south,Carla Tan,2,1800,"P3,600"
+1036,5/18/2026,USB Cable, WEST,,6,120,720
+1045,"Dec 4, 2026",Monitor, WEST,Ben Reyes,4,8500,34000
+1049,25-01-2026,Keyboard,south,Carla Tan,5,900,4500
+1027,12/26/2026, Mouse,south,Carla Tan,7,350,2450
+1046,"Sep 13, 2026",Mouse,east,Carla Tan,7,350,2450
+1006,2026-09-23,KEYBOARD,North,Dan Lim,2,900,1800
+1040,"Jan 25, 2026", Mouse,North,Ana Cruz,5,350,1750
+1011,2026-10-16,Keyboard,west ,Dan Lim,-3,900,5400
+1006,2026-09-23,KEYBOARD,North,Dan Lim,2,900,1800
+1017,"Nov 8, 2026", Mouse,North,Carla Tan,4,350,1400
+1005,9/4/2026,Monitor,East ,Ben Reyes,3,8500,25500
+1001,2026-07-21,KEYBOARD,North,Carla Tan,,900,2700
+1055,15-05-2026,usb cable,South,Carla Tan,4,120,480
+1004,2026-07-02,USB cable ,South,Carla Tan,10,120,1200
+1023,"Aug 15, 2026",laptop,West,Ben Reyes,2,45000,90000
+1052,2026-04-03,laptop,East,Carla Tan,10,45000,450000
+1009,2026-05-20,KEYBOARD,north ,Ben Reyes,8,900,7200
+1041,17-10-2026,monitor ,SOUTH ,Dan Lim,6,8500,51000
+1013,1/15/2026,Head set,East,,6,1800,10800
+1022,05-07-2026, Mouse,east,Dan Lim,10,350,3500
+1015,7/18/2026,mouse ,East ,Carla Tan,8,350,2800
+1014,"May 5, 2026",laptop,south,Ana Cruz,4,45000,180000
+1045,"Dec 4, 2026",Monitor, WEST,Ben Reyes,4,8500,34000
+1020,2/7/2026,Laptop,west ,Ana Cruz,4,45000,180000
+1033,"Aug 26, 2026", Mouse,south,,10,350,"P3,500"
+1026,12-03-2026,USB cable ,South,Ben Reyes,6,120,720
+1035,4/1/2026,monitor ,East ,Ben Reyes,4,8500,34000
+1032,8/13/2026,Laptop,North,Ana Cruz,7,45000,315000
+1043,8/11/2026,laptop,North,Ben Reyes,7,"45,000",315000
+1028,"Jan 26, 2026",headset,East,Carla Tan,1,1800,1800
+1042,12/17/2026,usb cable,East,Dan Lim,4,120,480
+1053,2026-05-20,USB cable ,SOUTH ,Ben Reyes,7,120,840
