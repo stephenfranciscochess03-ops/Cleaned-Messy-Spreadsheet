@@ -38,7 +38,7 @@ df["Date"] = df1.combine_first(df2).combine_first(df3).combine_first(df4)
 df = df.drop_duplicates()
 
 # 7. Handles Negative Values
-df.loc[33, "Qty"] = Quantity_calc(df.loc[33, "Total"], df.loc[33, "Unit Price"])
+df.loc[df["Qty"] < 0, "Qty"] = df["Total"] / df["Unit Price"]
 
 # 8. Calculates total sales by month and by product
 total_product_sales = df.groupby("Product")
